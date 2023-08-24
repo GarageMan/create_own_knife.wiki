@@ -6,5 +6,6 @@ Sources of knowledge:
 Tools you need:
 
 * [Blender](https://www.blender.org/download/)
-* DayZ Tools: Object Builder
-* DayZ Tools: Tex View
+* [DayZ Tools](https://youtu.be/OpdBIkhKZm4)
+  * Object Builder
+  * Tex View
